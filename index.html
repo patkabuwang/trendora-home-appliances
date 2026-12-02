@@ -1503,6 +1503,5 @@ function load(){rpc('product_rating_summary').then(show).catch(function(){})}
 document.querySelectorAll('.stars').forEach(function(g){var p=pid(g),mine=store('trendora_rate_'+p);if(mine)mark(g,mine);
 g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!p)return;var v=+b.getAttribute('data-v');mark(g,v);msg(g,'Saving…');
 rpc('rate_product',{p_product:p,p_device:dev,p_stars:v}).then(function(){store('trendora_rate_'+p,String(v));msg(g,'Thanks for rating!');load()}).catch(function(){msg(g,"Couldn't save your rating. Please try again.")})})});
-load();})();</script><script>/* SmartWebChat: force English */try{Object.defineProperty(navigator,"language",{get:function(){return "en-US"},configurable:true});Object.defineProperty(navigator,"languages",{get:function(){return ["en-US","en"]},configurable:true});}catch(e){}</script><script src="https://smartwebchat.eu/embed.js" data-smartwebchat-id="d7b10e82-200f-41eb-bf6e-83733afa9291"></script>
-</body>
+load();})();</script></body>
 </html>
